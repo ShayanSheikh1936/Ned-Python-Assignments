@@ -10,35 +10,35 @@
 # o getArea(): returns area of the circle 
 # Instantiate necessary objects to test the functionality of this class.
 
-# class Circle:
-#     radius =""
-#     color =""
+class Circle:
+    radius =""
+    color =""
 
-#     def setRadius(self,r):
-#         self.radius=r
+    def setRadius(self,r):
+        self.radius=r
     
-#     def setColor(self,c):
-#         self.color=c
+    def setColor(self,c):
+        self.color=c
     
-#     def getRadius(self):
-#         return self.radius
+    def getRadius(self):
+        return self.radius
     
-#     def getColor(self):
-#         return self.color
+    def getColor(self):
+        return self.color
     
-#     def getCircumference(self):
-#         return 2*3.14*self.radius
+    def getCircumference(self):
+        return 2*3.14*self.radius
     
-#     def getArea(self):
-#         return 3.14*self.radius*self.radius
+    def getArea(self):
+        return 3.14*self.radius*self.radius
 
-# c1=Circle()
-# c1.setRadius(10)
-# c1.setColor("red")
-# print(c1.getRadius())
-# print(c1.getColor())
-# print(c1.getCircumference())
-# print(c1.getArea())
+c1=Circle()
+c1.setRadius(10)
+c1.setColor("red")
+print(c1.getRadius())
+print(c1.getColor())
+print(c1.getCircumference())
+print(c1.getArea())
 
 # ===============================================================================================================
 
@@ -49,41 +49,41 @@
 # Make all the methods public and decide appropriate parameter(s) and return types wherever needed. Also create 
 # appropriate public attributes. Instantiate necessary objects to test the functionality of this class.
 
-# class BankAccount:
-#     balance=0
-#     def withdraw(self,amount):
-#         self.balance=self.balance - amount
-#         return self.balance
-#     def deposit(self,amount):
-#         self.balance=self.balance + amount
-#         return self.balance
-#     def Total(self):
-#         return self.balance
+class BankAccount:
+    balance=0
+    def withdraw(self,amount):
+        self.balance=self.balance - amount
+        return self.balance
+    def deposit(self,amount):
+        self.balance=self.balance + amount
+        return self.balance
+    def Total(self):
+        return self.balance
 
-# b1=BankAccount()
-# b1.deposit(1000)
-# b1.withdraw(500)
-# print(b1.Total())
+b1=BankAccount()
+b1.deposit(1000)
+b1.withdraw(500)
+print(b1.Total())
 
 # ===============================================================================================================
 
 # 3) Repeat problem 2, making all attributes private. Make appropriate changes in the code wherever needed. 
 
-# class BankAccount:
-#     __balance=0
-#     def withdraw(self,amount):
-#         self.__balance=self.__balance - amount
-#         return self.__balance
-#     def deposit(self,amount):
-#         self.__balance=self.__balance + amount
-#         return self.__balance
-#     def Total(self):
-#         return self.__balance
+class BankAccount:
+    __balance=0
+    def withdraw(self,amount):
+        self.__balance=self.__balance - amount
+        return self.__balance
+    def deposit(self,amount):
+        self.__balance=self.__balance + amount
+        return self.__balance
+    def Total(self):
+        return self.__balance
 
-# b1=BankAccount()
-# b1.deposit(1000)
-# b1.withdraw(500)
-# print(b1.Total())
+b1=BankAccount()
+b1.deposit(1000)
+b1.withdraw(500)
+print(b1.Total())
 
 # ==============================================================================================
 
@@ -94,40 +94,40 @@
 # • pay(): returns the pay as product of hoursWorked and wageRate 
 # Instantiate necessary objects to test the functionality of this class. 
 
-# class Worker:
-#     __hoursWorked=0
-#     __wageRate=0
-#     def setHoursWorked(self,h):
-#         self.__hoursWorked=h
-#     def changeRate(self,r):
-#         self.__wageRate=r
-#     def pay(self):
-#         return self.__hoursWorked*self.__wageRate
+class Worker:
+    __hoursWorked=0
+    __wageRate=0
+    def setHoursWorked(self,h):
+        self.__hoursWorked=h
+    def changeRate(self,r):
+        self.__wageRate=r
+    def pay(self):
+        return self.__hoursWorked*self.__wageRate
 
-# w1=Worker()
-# w1.setHoursWorked(10)
-# w1.changeRate(100)
-# print(w1.pay())
+w1=Worker()
+w1.setHoursWorked(10)
+w1.changeRate(100)
+print(w1.pay())
 
 # ===================================================================================================
 
 # 5) Repeat problem 4, adding constructor to initialize the attributes. Also set attributes’ default values. 
 
-# class Worker:
-#     def __init__(self):
-#         self.__hoursWorked=0
-#         self.__wageRate=0
-#     def setHoursWorked(self,h):
-#         self.__hoursWorked=h
-#     def changeRate(self,r):
-#         self.__wageRate=r
-#     def pay(self):
-#         return self.__hoursWorked*self.__wageRate
+class Worker:
+    def __init__(self):
+        self.__hoursWorked=0
+        self.__wageRate=0
+    def setHoursWorked(self,h):
+        self.__hoursWorked=h
+    def changeRate(self,r):
+        self.__wageRate=r
+    def pay(self):
+        return self.__hoursWorked*self.__wageRate
 
-# w1=Worker()
-# w1.setHoursWorked(10)
-# w1.changeRate(100)
-# print(w1.pay())
+w1=Worker()
+w1.setHoursWorked(10)
+w1.changeRate(100)
+print(w1.pay())
 
 # ==========================================================================================================
 
@@ -135,41 +135,41 @@
 # define related constructor and public getter/setter methods. Use appropriate types for all attributes, method 
 # parameters and return values wherever needed. Instantiate necessary objects to test the functionality of this class. 
 
-# class Vehicles:
-#     def __init__(self,noOfWheels,color,modelNo):
-#         self.__noOfWheels=noOfWheels
-#         self.__color=color
-#         self.__modelNo=modelNo
+class Vehicles:
+    def __init__(self,noOfWheels,color,modelNo):
+        self.__noOfWheels=noOfWheels
+        self.__color=color
+        self.__modelNo=modelNo
 
-#     def getNoOfWheels(self):
-#         return self.__noOfWheels
+    def getNoOfWheels(self):
+        return self.__noOfWheels
 
-#     def getColor(self):
-#         return self.__color
+    def getColor(self):
+        return self.__color
 
-#     def getModelNo(self):
-#         return self.__modelNo
+    def getModelNo(self):
+        return self.__modelNo
 
-#     def setNoOfWheels(self,noOfWheels):
-#         self.__noOfWheels=noOfWheels
+    def setNoOfWheels(self,noOfWheels):
+        self.__noOfWheels=noOfWheels
 
-#     def setColor(self,color):
-#         self.__color=color
+    def setColor(self,color):
+        self.__color=color
 
-#     def setModelNo(self,modelNo):
-#         self.__modelNo=modelNo
+    def setModelNo(self,modelNo):
+        self.__modelNo=modelNo
 
-# v1=Vehicles(4,"red",1234)
-# print(v1.getNoOfWheels())
-# print(v1.getColor())
-# print(v1.getModelNo())
+v1=Vehicles(4,"red",1234)
+print(v1.getNoOfWheels())
+print(v1.getColor())
+print(v1.getModelNo())
 
-# v1.setNoOfWheels(6)
-# v1.setColor("blue")
-# v1.setModelNo(5678)
-# print(v1.getNoOfWheels())
-# print(v1.getColor())
-# print(v1.getModelNo())
+v1.setNoOfWheels(6)
+v1.setColor("blue")
+v1.setModelNo(5678)
+print(v1.getNoOfWheels())
+print(v1.getColor())
+print(v1.getModelNo())
 
 # ===========================================================================================================
 
@@ -177,26 +177,26 @@
 # with appropriate constructor and public getter/setter methods. Decide appropriate types for all attributes, method 
 # parameters and return values for this new class.  
 
-# class Engine:
-#     def __init__(self,engineNo,dateOfManufacture):
-#         self.__engineNo=engineNo
-#         self.__dateOfManufacture=dateOfManufacture
-#     def getEngineNo(self):
-#         return self.__engineNo
-#     def getDateOfManufacture(self):
-#         return self.__dateOfManufacture
-#     def setEngineNo(self,engineNo):
-#         self.__engineNo=engineNo
-#     def setDateOfManufacture(self,dateOfManufacture):
-#         self.__dateOfManufacture=dateOfManufacture
+class Engine:
+    def __init__(self,engineNo,dateOfManufacture):
+        self.__engineNo=engineNo
+        self.__dateOfManufacture=dateOfManufacture
+    def getEngineNo(self):
+        return self.__engineNo
+    def getDateOfManufacture(self):
+        return self.__dateOfManufacture
+    def setEngineNo(self,engineNo):
+        self.__engineNo=engineNo
+    def setDateOfManufacture(self,dateOfManufacture):
+        self.__dateOfManufacture=dateOfManufacture
 
-# e1=Engine(1234,"01/01/2020")
-# print(e1.getEngineNo())
-# print(e1.getDateOfManufacture())
-# e1.setEngineNo(5678)
-# e1.setDateOfManufacture("01/01/2021")
-# print(e1.getEngineNo())
-# print(e1.getDateOfManufacture())
+e1=Engine(1234,"01/01/2020")
+print(e1.getEngineNo())
+print(e1.getDateOfManufacture())
+e1.setEngineNo(5678)
+e1.setDateOfManufacture("01/01/2021")
+print(e1.getEngineNo())
+print(e1.getDateOfManufacture())
 
 # ===========================================================================================================
 
@@ -206,25 +206,25 @@
 # exercises this class by creating one uninitialized and two initialized Int values, adding the two initialized values and 
 # placing the response in the uninitialized value, and then displaying this result. 
 
-# class Int:
-#     __value=0
-#     def __init__(self,value=0):
-#         self.__value=value
-#     def setValue(self,value):
-#         self.__value=value
-#     def getValue(self):
-#         return self.__value
-#     def add(self,value):
-#         self.__value=self.__value+value
-#     def display(self):
-#         print(self.__value)
+class Int:
+    __value=0
+    def __init__(self,value=0):
+        self.__value=value
+    def setValue(self,value):
+        self.__value=value
+    def getValue(self):
+        return self.__value
+    def add(self,value):
+        self.__value=self.__value+value
+    def display(self):
+        print(self.__value)
 
-# i1=Int()
-# i2=Int(10)
-# i3=Int(20)
-# i1.add(i2.getValue())
-# i1.add(i3.getValue())
-# i1.display()
+i1=Int()
+i2=Int(10)
+i3=Int(20)
+i1.add(i2.getValue())
+i1.add(i3.getValue())
+i1.display()
 
 # ===========================================================================================================
 
@@ -237,29 +237,29 @@
 # function called display() displays the two totals. Include a program to test this class. This program should allow the user to select one key to count a paying car, and another to count a nonpaying car; and any other key to print out 
 # the total cars and total cash and then exit.
 
-# class TollBooth:
-#     __totalCars=0
-#     __totalMoney=0
-#     def payingCar(self):
-#         self.__totalCars=self.__totalCars+1
-#         self.__totalMoney=self.__totalMoney+50
-#     def nopayCar(self):
-#         self.__totalCars=self.__totalCars+1
-#     def display(self):
-#         print(self.__totalCars)
-#         print(self.__totalMoney)
+class TollBooth:
+    __totalCars=0
+    __totalMoney=0
+    def payingCar(self):
+        self.__totalCars=self.__totalCars+1
+        self.__totalMoney=self.__totalMoney+50
+    def nopayCar(self):
+        self.__totalCars=self.__totalCars+1
+    def display(self):
+        print(self.__totalCars)
+        print(self.__totalMoney)
 
-# t1=TollBooth()
-# while True:
-#     key=input("Enter key:")
-#     if key=="1":
-#         t1.payingCar()
-#     elif key=="2":
-#         t1.nopayCar()
-#     elif key=="3":
-#         t1.display()
-#     else:
-#         break 
+t1=TollBooth()
+while True:
+    key=input("Enter key:")
+    if key=="1":
+        t1.payingCar()
+    elif key=="2":
+        t1.nopayCar()
+    elif key=="3":
+        t1.display()
+    else:
+        break 
 
 # ===========================================================================================================
 
@@ -269,32 +269,32 @@
 # of the self object. Instantiate two objects t1 and t2 to any arbitrary values, display both the objects, add t2 to t1 
 # and display the result. 
 
-# class Time:
-#     def __init__(self,hours=0,minutes=0,seconds=0):
-#         self.__hours=hours
-#         self.__minutes=minutes
-#         self.__seconds=seconds
-#     def display(self):
-#         print(self.__hours,":",self.__minutes,":",self.__seconds)
-#     def addTime(self,t2):
-#         self.__hours=self.__hours+t2.__hours
-#         self.__minutes=self.__minutes+t2.__minutes
-#         self.__seconds=self.__seconds+t2.__seconds
-#         if self.__seconds>=60:
-#             self.__seconds=self.__seconds-60
-#             self.__minutes=self.__minutes+1
-#         if self.__minutes>=60:
-#             self.__minutes=self.__minutes-60
-#             self.__hours=self.__hours+1
-#         if self.__hours>=24:
-#             self.__hours=self.__hours-24
+class Time:
+    def __init__(self,hours=0,minutes=0,seconds=0):
+        self.__hours=hours
+        self.__minutes=minutes
+        self.__seconds=seconds
+    def display(self):
+        print(self.__hours,":",self.__minutes,":",self.__seconds)
+    def addTime(self,t2):
+        self.__hours=self.__hours+t2.__hours
+        self.__minutes=self.__minutes+t2.__minutes
+        self.__seconds=self.__seconds+t2.__seconds
+        if self.__seconds>=60:
+            self.__seconds=self.__seconds-60
+            self.__minutes=self.__minutes+1
+        if self.__minutes>=60:
+            self.__minutes=self.__minutes-60
+            self.__hours=self.__hours+1
+        if self.__hours>=24:
+            self.__hours=self.__hours-24
 
-# t1=Time(10,20,30)
-# t2=Time(1,2,3)
-# t1.display()
-# t2.display()
-# t1.addTime(t2)
-# t1.display()
+t1=Time(10,20,30)
+t2=Time(1,2,3)
+t1.display()
+t2.display()
+t1.addTime(t2)
+t1.display()
 
 # ===========================================================================================================
 
@@ -311,28 +311,28 @@
 # with the constructor, and then, within a loop, allows the user to input any angle value, and then displays the value. 
 # You can use the hex character constant ‘\xF8’, which usually prints a degree (°) symbol.
 
-# class Angle:
-#     __degrees=0
-#     __minutes=0.0
-#     __direction=0
-#     def __init__(self,degrees=0,minutes=0.0,direction=0):
-#         self.__degrees=degrees
-#         self.__minutes=minutes
-#         self.__direction=direction
-#     def getAngle(self):
-#         print(self.__degrees,"°",self.__minutes,"'",self.__direction)
-#     def setAngle(self,degrees,minutes,direction):
-#         self.__degrees=degrees
-#         self.__minutes=minutes
-#         self.__direction=direction
+class Angle:
+    __degrees=0
+    __minutes=0.0
+    __direction=0
+    def __init__(self,degrees=0,minutes=0.0,direction=0):
+        self.__degrees=degrees
+        self.__minutes=minutes
+        self.__direction=direction
+    def getAngle(self):
+        print(self.__degrees,"°",self.__minutes,"'",self.__direction)
+    def setAngle(self,degrees,minutes,direction):
+        self.__degrees=degrees
+        self.__minutes=minutes
+        self.__direction=direction
 
-# a1=Angle()
-# while True:
-#     a1.getAngle()
-#     degrees=int(input("Enter degrees:"))
-#     minutes=float(input("Enter minutes:"))
-#     direction=input("Enter direction:")
-#     a1.setAngle(degrees,minutes,direction)    
+a1=Angle()
+while True:
+    a1.getAngle()
+    degrees=int(input("Enter degrees:"))
+    minutes=float(input("Enter minutes:"))
+    direction=input("Enter direction:")
+    a1.setAngle(degrees,minutes,direction)    
 
 # ===========================================================================================================
 
@@ -343,22 +343,22 @@
 # serial number. Then write a main program that creates three objects and queries each one about its serial number. 
 # They should respond I am object number 2, and so on. 
 
-# class Tracker:
-#     __count=0
-#     def __init__(self):
-#         Tracker.__count+=1
-#         self.__count=Tracker.__count
-#     def getSerialNumber(self):
-#         return self.__count
+class Tracker:
+    __count=0
+    def __init__(self):
+        Tracker.__count+=1
+        self.__count=Tracker.__count
+    def getSerialNumber(self):
+        return self.__count
 
    
-# t1=Tracker()
-# t2=Tracker()
-# t3=Tracker()
+t1=Tracker()
+t2=Tracker()
+t3=Tracker()
 
-# print("I am object number",t1.getSerialNumber())
-# print("I am object number",t2.getSerialNumber())
-# print("I am object number",t3.getSerialNumber())
+print("I am object number",t1.getSerialNumber())
+print("I am object number",t2.getSerialNumber())
+print("I am object number",t3.getSerialNumber())
 
 # ===========================================================================================================
 
@@ -368,53 +368,51 @@
 # object; another should report the serial number and position. Write a main program that creates three ships, asks the 
 # user to input the position of each, and then displays each ship’s number and position.
 
-# class Angle:
-#     def __init__(self):
-#         self.degrees = 0
-#         self.minutes = 0.0
-#         self.direction = ''
+class Angle:
+    def __init__(self):
+        self.degrees = 0
+        self.minutes = 0.0
+        self.direction = ''
 
-#     def get_angle(self, angle_type):
-#         self.degrees = int(input(f"Enter {angle_type} degrees: "))
-#         self.minutes = float(input(f"Enter {angle_type} minutes: "))
-#         self.direction = input(
-#             f"Enter {angle_type} direction (N/S/E/W): "
-#         ).upper()
+    def get_angle(self, angle_type):
+        self.degrees = int(input(f"Enter {angle_type} degrees: "))
+        self.minutes = float(input(f"Enter {angle_type} minutes: "))
+        self.direction = input(
+            f"Enter {angle_type} direction (N/S/E/W): "
+        ).upper()
 
-#     def display_angle(self):
-#         print(f"{self.degrees}° {self.minutes}' {self.direction}", end="")
+    def display_angle(self):
+        print(f"{self.degrees}° {self.minutes}' {self.direction}", end="")
 
-# class Ship:
-#     count = 0  # class attribute for numbering ships
+class Ship:
+    count = 0  # class attribute for numbering ships
 
-#     def __init__(self):
-#         Ship.count += 1
-#         self.ship_number = Ship.count
-#         self.latitude = Angle()
-#         self.longitude = Angle()
+    def __init__(self):
+        Ship.count += 1
+        self.ship_number = Ship.count
+        self.latitude = Angle()
+        self.longitude = Angle()
 
-#     def get_position(self):
-#         print(f"\nEnter position for Ship {self.ship_number}")
-#         self.latitude.get_angle("latitude")
-#         self.longitude.get_angle("longitude")
+    def get_position(self):
+        print(f"\nEnter position for Ship {self.ship_number}")
+        self.latitude.get_angle("latitude")
+        self.longitude.get_angle("longitude")
 
-#     def report_position(self):
-#         print(f"\nShip Number: {self.ship_number}")
-#         print("Latitude: ", end="")
-#         self.latitude.display_angle()
-#         print("\nLongitude:", end=" ")
-#         self.longitude.display_angle()
-#         print()
+    def report_position(self):
+        print(f"\nShip Number: {self.ship_number}")
+        print("Latitude: ", end="")
+        self.latitude.display_angle()
+        print("\nLongitude:", end=" ")
+        self.longitude.display_angle()
+        print()
 
-
-
-# ships = []
+ships = []
     
-# for i in range(3):
-#     ship = Ship()
-#     ship.get_position()
-#     ships.append(ship)
+for i in range(3):
+    ship = Ship()
+    ship.get_position()
+    ships.append(ship)
 
-#     print("\n--- Ship Positions ---")
-#     for ship in ships:
-#         ship.report_position()
+    print("\n--- Ship Positions ---")
+    for ship in ships:
+        ship.report_position()
